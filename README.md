@@ -13,6 +13,12 @@ I’m working toward a career in RTL design. My current focus is serial communic
 | Analog IC design | A three-stage 2.4 GHz low-noise amplifier in 180 nm CMOS during my internship at IIIT Allahabad | Cadence Virtuoso |
 | Embedded systems | A seed viability prototype using a CO₂ sensor | ESP32 |
 
+## [Verilog RTL Lab](https://github.com/venz1908/verilog-rtl-lab)
+
+34 Verilog modules with individual self-checking testbenches. The collection includes a 10:1 selector built from three 4:1 muxes, overlapping Mealy and Moore detectors, UART loopback and a full-duplex SPI master with three slaves.
+
+[Browse RTL](https://github.com/venz1908/verilog-rtl-lab/tree/main/rtl) · [Explore testbenches](https://github.com/venz1908/verilog-rtl-lab/tree/main/tb)
+
 ## [Puducherry Smart Crop Doctor](https://github.com/venz1908/puducherry-smart-crop-doctor)
 
 I built a Streamlit prototype with English and Tamil labels to explore 500 regional crop records. It uses OpenCV to estimate leaf discoloration and includes a MobileNetV2 training script. The next step is to evaluate the classifier on independently labelled field images.
