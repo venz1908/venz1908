@@ -1,16 +1,20 @@
-## Hi there 👋
+# S. Kaven
 
-<!--
-**venz1908/venz1908** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electronics and Communication Engineering · Class of 2028**  
+Achariya College of Engineering Technology · Puducherry, India
 
-Here are some ideas to get you started:
+I’m working toward a career in RTL design. My current focus is serial communication in Verilog, from designing a UART transmitter and receiver to checking how an SPI master selects one of three peripherals.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering experience
+
+| Area | What I’ve worked on | Tools |
+| --- | --- | --- |
+| Digital design | UART, multi-peripheral SPI, adders and simulation testbenches | Verilog, Vivado |
+| Analog IC design | A three-stage 2.4 GHz low-noise amplifier in 180 nm CMOS during my internship at IIIT Allahabad | Cadence Virtuoso |
+| Embedded systems | A seed viability prototype using a CO₂ sensor | ESP32 |
+
+## [Puducherry Smart Crop Doctor](https://github.com/venz1908/puducherry-smart-crop-doctor)
+
+I built a Streamlit prototype with English and Tamil labels to explore 500 regional crop records. It uses OpenCV to estimate leaf discoloration and includes a MobileNetV2 training script. The next step is to evaluate the classifier on independently labelled field images.
+
+[Explore the source](https://github.com/venz1908/puducherry-smart-crop-doctor/tree/main/src) · [Run the project locally](https://github.com/venz1908/puducherry-smart-crop-doctor#1-setup)
